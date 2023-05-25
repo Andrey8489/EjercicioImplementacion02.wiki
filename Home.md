@@ -4,7 +4,7 @@ Edit
 
 Protecto UML de EjercicioImplementacion01 plataforma audiovisual de streaming.
 
-https://app.genmymodel.com/editor/edit/_d6yxkPXcEe2WPKO9eknDFA#
+https://app.genmymodel.com/api/projects/_d6yxkPXcEe2WPKO9eknDFA/diagrams/_d6yxk_XcEe2WPKO9eknDFA/svg
 
 Glosario
 
